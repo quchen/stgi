@@ -83,8 +83,8 @@ The spineless tagless graph reduction machine, STG for short, is an automaton
 used to map non-strict functional languages onto stock hardware. It was
 developed for, and is heavily used in, [the Haskell compiler GHC][ghc].
 
-This project implements an interpreter for the STG as it is [described in the
-1992 paper on the subject][stg1992], with the main focus on being nice to a
+This project implements an interpreter for the STG as it is described in the
+1992 paper ["Implementing Lazy Functional Languages on Stock Hardware: The Spineless Tagless G-machine"][stg1992], with the main focus on being nice to a
 human user. Things that might be important for an actual compiler backend, such
 as performance or static analysis, are not considered in general, only if it
 helps the understanding of the STG.
@@ -600,4 +600,4 @@ now, but it's on my list of long-term goals (alongside the current push/enter).
 [fastcurry]: http://research.microsoft.com/en-us/um/people/simonpj/papers/eval-apply/
 [ghc]: https://www.haskell.org/ghc/
 [stack]: http://haskellstack.org/
-[stg1992]: http://research.microsoft.com/apps/pubs/default.aspx?id=67083
+[stg1992]: https://www.microsoft.com/en-us/research/publication/implementing-lazy-functional-languages-on-stock-hardware-the-spineless-tagless-g-machine
